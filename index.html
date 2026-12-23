@@ -1,494 +1,597 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Arghavan Mohaqeq — AI Film Director</title>
-<meta name="description" content="Arghavan Mohaqeq is an AI film director and motion designer making commercials, brand films, animation and music-driven films.">
+<meta name="description" content="Explore films, stills and character work by Arghavan Mohaqeq, an AI film director and motion designer.">
 <meta property="og:title" content="Arghavan Mohaqeq — AI Film Director">
-<meta property="og:description" content="AI commercials, brand films and animation, directed shot by shot.">
-<meta property="og:image" content="assets/og-image.jpg">
+<meta property="og:description" content="Selected commercials, animation and music films directed by Arghavan Mohaqeq.">
 <meta property="og:type" content="website">
+<meta property="og:image" content="https://amhq-showreel-2026.moonlitactor64.chatgpt.site/showreel-2026.webp">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/webp" href="https://d2ol7oe51mr4n9.cloudfront.net/user_3JM9Zf3TExXXFtsrGc8W2PnGrLR/95678f3b-fb49-49d0-be4c-5c11c747b50e.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Inter:wght@400;600&amp;display=swap">
 <style>
-:root{
-  --bg:#f6f5f2; --ink:#111; --muted:#76746f; --line:#e2e0db; --card:#e9e7e2; --accent:#2a2e8c;
-  --sans:"Inter Tight",system-ui,-apple-system,sans-serif; --serif:"Instrument Serif",Georgia,serif;
-  --gutter:clamp(16px,4vw,56px); --max:1400px;
-}
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased;scroll-padding-top:72px}
-body{font-family:var(--sans);font-size:16px;line-height:1.55;background:var(--bg);color:var(--ink)}
-img,video,iframe{display:block;max-width:100%}
-a{color:inherit;text-decoration:none}
-button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
-:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
-.wrap{max-width:var(--max);margin-inline:auto;padding-inline:var(--gutter)}
-
-/* nav */
-.nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .2s}
-.nav.scrolled{border-bottom-color:var(--line)}
-.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
-.brand{font-weight:600;letter-spacing:-.01em}
-.nav-links{display:flex;gap:28px;font-size:15px;color:var(--muted)}
-.nav-links a:hover{color:var(--ink)}
-
-/* hero */
-.hero{padding:clamp(72px,14vw,180px) 0 clamp(48px,8vw,96px)}
-.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(44px,8.4vw,132px);line-height:.95;letter-spacing:-.02em;max-width:14ch}
-.hero h1 em{font-style:italic;color:var(--accent)}
-.hero p{margin-top:28px;max-width:46ch;color:var(--muted);font-size:clamp(16px,1.35vw,19px)}
-
-/* hero layout + mascot */
-.hero .wrap{display:grid;grid-template-columns:1.25fr 1fr;align-items:end;gap:clamp(24px,4vw,64px)}
-.hero-mascot{justify-self:end;width:100%;max-width:520px}
-.now{display:inline-flex;align-items:center;gap:10px;margin-top:28px;font-size:14px;padding:8px 14px;border:1px solid var(--line);border-radius:999px}
-.now i{width:8px;height:8px;border-radius:50%;background:#e0533d;box-shadow:0 0 0 0 rgba(224,83,61,.5);animation:pulse 2s infinite}
-@keyframes pulse{70%{box-shadow:0 0 0 8px rgba(224,83,61,0)}100%{box-shadow:0 0 0 0 rgba(224,83,61,0)}}
-.fig{position:relative;aspect-ratio:var(--ratio);cursor:pointer}
-.fig-hop{position:absolute;inset:0;transform-origin:50% 100%}
-.fig img{width:100%;height:100%;object-fit:contain;user-select:none;-webkit-user-drag:none}
-.hero-mascot .fig img{filter:drop-shadow(0 24px 28px rgba(17,17,17,.14))}
-.lid{position:absolute;border-radius:50%;transform:scaleY(0);transform-origin:50% 0;background:linear-gradient(var(--lid1),var(--lid2))}
-.fig.blink .lid{animation:blink .28s ease-in-out}
-@keyframes blink{45%,55%{transform:scaleY(1)}}
-.fig-hop.hop{animation:hop .7s cubic-bezier(.2,.9,.25,1)}
-@keyframes hop{30%{transform:translateY(-6%) scale(.98,1.03)}55%{transform:translateY(0) scale(1.03,.97)}75%{transform:scale(.99,1.01)}}
-.head{display:inline-block;width:30px;height:30px;border-radius:50%;overflow:hidden;vertical-align:middle;margin-right:10px;background:var(--card)}
-.head img{width:100%;height:100%;object-fit:cover;transform:scale(1.25)}
-.about-side .fig{max-width:340px;border-radius:6px;overflow:hidden}
-.about-side .fig img{object-fit:cover}
-.about-side .label{display:block;margin-bottom:20px}
-.tools{display:grid;gap:6px}
-.tools b{font-weight:500}
-.tools span{color:var(--muted)}
-
-/* showreel */
-.reel{position:relative;display:block;width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:4px;background:#111}
-.reel img{width:100%;height:100%;object-fit:cover;transition:transform 1s cubic-bezier(.2,.8,.2,1)}
-.reel:hover img{transform:scale(1.02)}
-.reel-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.94);padding:14px 22px;border-radius:999px;font-size:15px;font-weight:500;transition:transform .25s}
-.reel:hover .reel-play{transform:translate(-50%,-50%) scale(1.05)}
-.reel-play svg{width:11px}
-
-/* work */
-.work-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:20px;border-top:1px solid var(--line);padding-top:24px;margin-bottom:28px}
-.label{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
-.filters{display:flex;flex-wrap:wrap;gap:6px}
-.filter{padding:7px 14px;border:1px solid var(--line);border-radius:999px;font-size:14px;color:var(--muted);transition:.2s}
-.filter:hover{color:var(--ink);border-color:var(--ink)}
-.filter.active{background:var(--ink);border-color:var(--ink);color:var(--bg)}
-.filter sup{font-size:10px;margin-left:3px;opacity:.6}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,1.8vw,24px) clamp(14px,1.8vw,24px)}
-.card{opacity:0;transform:translateY(12px);animation:in .5s ease forwards}
-@keyframes in{to{opacity:1;transform:none}}
-.media{position:relative;display:block;width:100%;aspect-ratio:4/5;overflow:hidden;background:var(--card);border-radius:4px}
-.media img,.media video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.8,.2,1),opacity .4s}
-.media video{opacity:0}
-.media.playing video{opacity:1}
-.card:hover .media img,.card:hover .media video{transform:scale(1.03)}
-.play{position:absolute;left:14px;bottom:14px;width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.92);display:grid;place-items:center;opacity:0;transform:scale(.85);transition:.25s}
-.card:hover .play,.media:focus-visible .play{opacity:1;transform:none}
+:root{--ink:#151516;--bg:#f9f8f5;--blue:#30328e;--line:#deded9;--muted:#595961;--g:clamp(20px,5.3vw,90px);--serif:"Instrument Serif",Georgia,serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:22px}
+body,h1,h2,h3,p,dl,dd{margin:0}
+body{background:var(--bg);color:var(--ink);font:1rem/1.48 Inter,Arial,sans-serif;letter-spacing:-.025em;-webkit-font-smoothing:antialiased}
+a,button{color:inherit;text-decoration:none;cursor:pointer}
+button{font:inherit;letter-spacing:inherit;background:transparent;border:0;padding:0}
+a:focus-visible,button:focus-visible,video:focus-visible{outline:3px solid #797cff;outline-offset:4px}
+img,video{display:block;width:100%;height:auto}
+h1,h2{font:400 1rem/.98 var(--serif);letter-spacing:-.035em}
+em{color:var(--blue)}
+.wrap{max-width:1640px;padding-inline:var(--g);margin:auto}
+header{height:94px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center}
+.brand,.contact-link,nav,.foot,.tabs,.bar,.switch,.close,.meta,.tags{display:flex;align-items:center}
+.brand{font-family:Arial,sans-serif;font-weight:600;letter-spacing:-.045em;font-size:1.28rem;gap:10px;width:max-content}
+.brand img{width:46px;height:46px;border-radius:50%;flex:none}
+.contact-link{justify-self:end;white-space:nowrap;gap:10px;border:1px solid #bbbcb7;font-size:.925rem;padding:11px 20px;border-radius:50px;transition:background .22s}
+.contact-link svg{width:18px}
+.contact-link:hover{background:#eae9e5}
+nav{gap:clamp(20px,3vw,54px)}
+nav a:hover,.project:hover .meta,.foot a:hover,.mail:hover{color:var(--blue);text-decoration:underline;text-underline-offset:5px}
+.hero{display:grid;grid-template-columns:1.05fr 1fr;align-items:center;padding-top:clamp(46px,4.6vw,80px);padding-bottom:clamp(60px,5.6vw,94px)}
+h1{font-size:clamp(4rem,7.23vw,7.5rem);line-height:.96;letter-spacing:-.039em}
+.intro p{font-size:clamp(1.05rem,1.35vw,1.29rem);letter-spacing:-.027em;line-height:1.46;color:#505056;max-width:24em;margin:24px 0 0;text-wrap:pretty}
+.figure{position:relative;transform:rotate(-2deg);width:100%;justify-self:center}
+.figure img{filter:drop-shadow(0 18px 12px #29102010)}
+.marks{position:absolute;width:9%;top:9%;left:5%;color:var(--blue);transform:rotate(-14deg)}
+.collection{padding-bottom:clamp(60px,7vw,112px)}
+.reel-head{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-block:clamp(15px,2vw,28px);color:var(--muted)}
+.reel-head h2,.reel-head time{font:400 .8rem/1.3 Inter,Arial,sans-serif;letter-spacing:.065em;text-transform:uppercase}
+.reel-head time{font-variant-numeric:tabular-nums}
+.reel-cover{display:grid;place-items:center;position:relative;overflow:hidden;border-radius:8px;aspect-ratio:16/9;background:#34323f}
+.reel-cover img{position:absolute;inset:0;height:100%;object-fit:cover}
+.reel-cover span{position:relative;display:flex;align-items:center;gap:10px;padding:clamp(10px,1.3vw,17px) clamp(17px,2vw,27px);border-radius:50px;background:#fffefaee;font-size:clamp(.85rem,1.1vw,1.1rem);transition:transform .23s,background .23s;box-shadow:0 3px 15px #10101922}
+.reel-cover svg{width:.76em}
+.reel-cover:is(:hover,:focus-visible) span{transform:scale(1.05);background:white}
+.section-head,.bio{border-top:1px solid var(--line);padding-top:36px}
+.section-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:26px;gap:18px;flex-wrap:wrap}
+h2{font-size:clamp(3rem,4.1vw,4.6rem)}
+.tabs{gap:clamp(16px,1.75vw,32px);flex-wrap:wrap}
+.tabs button{font-size:.94rem;color:var(--muted);padding:9px 0;position:relative}
+.tabs button:hover,.tabs button[aria-pressed=true]{color:var(--blue)}
+.tabs button[aria-pressed=true]:after{content:'';position:absolute;bottom:3px;left:0;right:0;height:2px;background:currentColor}
+.grid,#images{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:38px clamp(16px,1.7vw,28px)}
+.project{display:block}
+.media,#images button{border-radius:14px;position:relative;overflow:hidden;background:#ecebe8;display:block;aspect-ratio:16/9}
+/* Keep the original framing of every artwork, including vertical film covers. */
+.media{isolation:isolate;background:#24232b}
+.media::before{content:'';position:absolute;inset:0;background:var(--cover) center/cover no-repeat;filter:blur(16px);transform:scale(1.13);opacity:.48;pointer-events:none}
+.media img,.media video,#images img{width:100%;height:100%;object-fit:contain;transition:opacity .28s}
+.media img{position:relative;z-index:1}
+.media video{position:absolute;inset:0;opacity:0;z-index:2;pointer-events:none}
+.media.preview img{opacity:0}
+.media.preview video{opacity:1}
+#images button{background:#eeedea}
+#images img{display:block}
+.play,.time{position:absolute;bottom:14px;display:grid;place-items:center;z-index:3;pointer-events:none}
+.play{left:15px;width:37px;height:37px;background:#fffefaed;color:#151518;border-radius:50%;box-shadow:0 2px 6px #0001}
 .play svg{width:12px;margin-left:2px}
-.tag{position:absolute;top:12px;left:12px;font-size:11px;letter-spacing:.06em;text-transform:uppercase;background:rgba(255,255,255,.92);padding:4px 8px;border-radius:999px}
-.meta{display:flex;justify-content:space-between;gap:12px;margin-top:12px;font-size:15px}
-.meta h3{font-weight:500;font-size:15px}
-.meta span{color:var(--muted);white-space:nowrap}
-.cat{color:var(--muted);font-size:14px;margin-top:2px}
-
-/* stills */
-.section{padding-top:clamp(80px,10vw,140px)}
-.stills-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(10px,1.4vw,18px)}
-.stills-grid button{aspect-ratio:4/5;overflow:hidden;background:var(--card);border-radius:4px}
-.stills-grid img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
-.stills-grid button:hover img{transform:scale(1.03)}
-
-/* about */
-.about{display:grid;grid-template-columns:1fr 1.4fr;gap:clamp(24px,5vw,80px);padding-top:24px;background:linear-gradient(var(--line),var(--line)) var(--gutter) 0/calc(100% - 2*var(--gutter)) 1px no-repeat}
-.about p{font-size:clamp(18px,1.7vw,24px);line-height:1.45;max-width:36ch}
-.about p+p{margin-top:18px}
-.about dl{display:grid;grid-template-columns:auto 1fr;gap:10px 28px;margin-top:40px;font-size:15px}
-.about dt{color:var(--muted)}
-
-/* contact */
-.contact{padding:clamp(100px,14vw,200px) 0 40px}
-.contact h2{font-family:var(--serif);font-weight:400;font-size:clamp(40px,7vw,104px);line-height:1;letter-spacing:-.02em}
-.mail{display:inline-block;margin-top:28px;font-size:clamp(18px,2.2vw,30px);border-bottom:1px solid currentColor;padding-bottom:2px}
-.mail:hover{color:var(--accent)}
-.links{display:flex;flex-wrap:wrap;gap:24px;margin-top:28px;font-size:15px;color:var(--muted)}
-.links a:hover{color:var(--ink)}
-.foot{display:flex;justify-content:space-between;margin-top:clamp(80px,10vw,140px);padding-top:20px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
-
-/* modal */
-.modal{position:fixed;inset:0;z-index:50;background:rgba(10,10,10,.94);display:none;align-items:center;justify-content:center;padding:56px 16px 24px}
-.modal.open{display:flex}
-.modal-close{position:absolute;top:14px;right:16px;width:40px;height:40px;color:#fff;display:grid;place-items:center}
-.modal-close svg{width:18px}
-.vm{display:flex;flex-direction:column;align-items:center;gap:16px;width:100%;max-width:1200px}
-.vm-stage{position:relative;width:100%;display:flex;justify-content:center}
-.vm-stage video,.vm-stage iframe{border:0;background:#000;display:block;max-width:100%;max-height:78vh;width:auto;height:auto}
-.vm-stage video{width:min(100%,calc(78vh * var(--r,1.778)));height:auto;aspect-ratio:var(--r,1.778)}
-.vm-stage iframe{width:100%;aspect-ratio:16/9}
-.vm-stage.v iframe{width:auto;height:78vh;aspect-ratio:9/16}
-.vm-info{color:#fff;text-align:center;max-width:60ch}
-.vm-info h3{font-weight:500;font-size:17px}
-.vm-info p{color:#aaa;font-size:14px;margin-top:4px}
-.lb-img{max-width:92vw;max-height:84vh;object-fit:contain}
-.lb-nav{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;color:#fff;display:grid;place-items:center}
-.lb-prev{left:8px}.lb-next{right:8px}
-.lb-nav svg{width:20px}
-
-@media (max-width:900px){
-  .grid{grid-template-columns:repeat(2,1fr)}
-  .stills-grid{grid-template-columns:repeat(2,1fr)}
-  .about{grid-template-columns:1fr}
-  .hero .wrap{grid-template-columns:1fr}
-  .hero-mascot{justify-self:start;max-width:420px}
-  .about-side .fig{max-width:260px}
+.time{right:14px;font-size:.8125rem;background:#111b;line-height:1;color:white;padding:6px 9px;border-radius:6px;letter-spacing:0;font-variant-numeric:tabular-nums}
+.meta{margin-top:14px;justify-content:space-between;align-items:baseline;gap:8px;font-size:clamp(1rem,1.32vw,1.34rem);letter-spacing:-.035em}
+.meta small,.tags{font-size:.88rem;letter-spacing:-.015em;color:var(--muted)}
+.tags{margin-top:4px;gap:8px}
+#images{grid-template-columns:repeat(4,1fr)}
+#images button{aspect-ratio:4/5}
+.bio{display:grid;grid-template-columns: .77fr 1fr;gap:8%;align-items:center;padding-block:clamp(48px,6vw,106px)}
+.bio img{border-radius:15px;width:100%;height:auto;object-fit:contain}
+.lead{font:400 clamp(1.75rem,2.4vw,2.4rem)/1.14 var(--serif);margin:26px 0 34px}
+.step{padding:18px 0;border-top:1px solid var(--line)}
+.step p{color:var(--muted);line-height:1.6;max-width:62ch}
+.step h3,.notes h3{margin:0 0 7px;font:600 1.07rem/1.35 Arial,sans-serif;letter-spacing:-.025em}
+footer{background:#eaeaf6;padding:clamp(54px,7vw,105px) 0 32px}
+footer h2{font-size:clamp(4.6rem,8vw,9rem)}
+.mail{display:inline-block;max-width:100%;overflow-wrap:anywhere;margin-top:24px;font-size:clamp(1.05rem,2.2vw,2rem);text-decoration:underline;text-underline-offset:6px}
+.foot{margin-top:76px;border-top:1px solid #ccccdf;padding-top:24px;gap:22px;flex-wrap:wrap;font-size:.92rem}
+.foot>span{margin-right:auto}.foot a:last-child{margin-left:auto}
+html:has(dialog[open]){overflow:hidden}
+dialog{background:#17171a;color:#fff;border:0;border-radius:18px;width:min(94vw,1430px);max-width:100%;max-height:94dvh;padding:0;overscroll-behavior:contain}
+dialog::backdrop{background:#09090dd9;backdrop-filter:blur(8px)}
+.frame,.still-box{padding:0 clamp(20px,2.6vw,42px)}
+.bar,.switch{justify-content:space-between;gap:14px;min-height:68px;font-size:.95rem;color:#dddde6}
+.bar{position:sticky;top:0;background:#17171a;z-index:1}
+.switch{border-top:1px solid #ffffff29;margin-top:25px}
+.switch>*:hover,.close:hover{text-decoration:underline;text-underline-offset:4px}
+.close{gap:10px;color:#fff;min-height:44px;white-space:nowrap}.close span{font-size:1.75rem;line-height:1}
+.film-layout{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(340px,1fr);align-items:center;gap:clamp(22px,3vw,56px)}
+.screen{--media-max-height:69vh;--media-aspect:1.777778;background:#0a0a0b;border-radius:10px;overflow:hidden;display:grid;place-items:center;min-width:0}
+.screen video{width:min(100%,calc(var(--media-max-height) * var(--media-aspect)));height:auto;max-height:var(--media-max-height);aspect-ratio:var(--media-aspect);object-fit:contain;display:block}
+.portrait .film-layout{grid-template-columns:minmax(280px,.8fr) minmax(340px,1fr)}
+#film.portrait{width:min(94vw,1010px)}
+.portrait .screen{--media-aspect:.5625;--media-max-height:min(67vh,720px)}
+@supports(height:100dvh){
+ .screen{--media-max-height:69dvh}
+ .portrait .screen{--media-max-height:min(67dvh,720px)}
 }
-@media (max-width:560px){
-  .nav-links{gap:16px;font-size:14px}
-  .nav-links .hide-sm{display:none}
-  .grid{grid-template-columns:1fr}
+.media-status{padding:16px;text-align:center;color:#dddde6;font-size:.9rem;max-width:100%}
+.media-status:not([hidden]){display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px}
+.media-status button,.media-status a{text-decoration:underline;text-underline-offset:3px;padding:8px 0}
+.media-status span{flex-basis:100%}
+.notes h2{font-size:clamp(2rem,3.3vw,3.4rem);text-wrap:balance;line-height:1.05}
+.notes p{margin:16px 0 28px;color:#d0d0da;font-size:1rem;line-height:1.52}
+.notes h3{font-size:1.1rem;margin-bottom:12px}
+#credits dl>div{display:flex;justify-content:space-between;gap:12px;border-top:1px solid #ffffff25;padding:10px 0;font-size:.95rem}
+#credits dt{color:#c4c4d2}#credits dd{text-align:right}
+.profile{display:grid;gap:18px;border-top:1px solid var(--line);padding:clamp(28px,3vw,52px) 0 clamp(56px,6vw,96px);font-size:clamp(1rem,1.32vw,1.32rem);line-height:1.55}
+.profile>div{display:grid;grid-template-columns:clamp(102px,11vw,180px) minmax(0,1fr);gap:12px}
+.profile dt,.profile .other{color:var(--muted)}
+.profile dd{text-wrap:pretty;max-width:84ch}
+.profile dd>div+div{margin-top:7px}
+.profile b{font-weight:600}
+.social{display:flex;flex-wrap:wrap;gap:clamp(22px,3vw,46px);margin-top:20px;color:var(--muted);font-size:clamp(1rem,1.35vw,1.26rem)}
+.social a{display:inline-flex;align-items:center;gap:.28em;padding-block:6px}
+.social a:hover{color:var(--blue);text-decoration:underline;text-underline-offset:5px}
+.social svg{width:.74em;height:.74em}
+.reel .film-layout{display:block}.reel .notes,.reel .switch{display:none}.reel .screen{margin-bottom:30px}
+.reel .screen{--media-max-height:76vh}
+@supports(height:100dvh){.reel .screen{--media-max-height:76dvh}}
+#viewer{width:min(94vw,1120px)}
+#viewer img{width:100%;height:calc(90vh - 146px);height:calc(90dvh - 146px);object-fit:contain;background:#101012;border-radius:8px}
+#viewer .switch{margin-top:12px}
+@media(max-width:980px){
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .film-layout,.portrait .film-layout{grid-template-columns:1fr}
+ .portrait .screen{--media-max-height:55vh;--media-max-height:55dvh}.notes{max-width:700px}
+ .hero{grid-template-columns:1.1fr 1fr}h1{font-size:7.6vw}
+ .brand{font-size:1.12rem}.contact-link{font-size:.9rem;padding:9px 14px}
+ .bio{gap:6%}.bio img{align-self:start}
 }
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.card{opacity:1;transform:none}}
+@media(max-width:740px){
+ header{height:auto;grid-template-columns:minmax(0,1fr) auto;padding-top:17px;gap:16px 10px}
+ nav{grid-row:2;grid-column:span 2;justify-content:center;gap:clamp(12px,6.5vw,36px);border-block:1px solid var(--line);padding:11px 0;font-size:.94rem}
+ .brand{font-size:1.06rem;gap:6px;min-width:0;width:auto;line-height:1.15}.brand img{width:36px;height:36px}
+ .contact-link{gap:6px;font-size:.84rem;padding:8px 11px}.contact-link svg{width:16px}
+ .hero{grid-template-columns:1fr;gap:32px;padding-block:42px}
+ h1{font-size:clamp(3.2rem,13.8vw,5.7rem)}
+ .intro p{margin:18px 0 0;font-size:1.05rem}
+ .figure{max-width:450px;width:92%}
+ .section-head{padding-top:27px;margin-bottom:20px;gap:12px;align-items:start;flex-direction:column}
+ .tabs{gap:2px 18px}.tabs button{font-size:.9rem;min-height:44px}
+ .bio{grid-template-columns:1fr;gap:30px}.bio img{max-height:none;object-position:50% 50%}
+ #images{grid-template-columns:repeat(2,1fr);gap:14px}
+ .foot{gap:15px;font-size:.88rem}.foot>span{width:100%}
+ dialog,#film.portrait,#viewer{width:100%;max-height:100vh;height:100vh;max-height:100dvh;height:100dvh;border-radius:0}
+ .bar,.switch{min-height:58px;font-size:.9rem}.switch{padding-bottom:env(safe-area-inset-bottom)}
+ .frame,.still-box{padding-inline:16px}
+ .reel .film-layout{display:grid;min-height:calc(100vh - 76px);min-height:calc(100dvh - 76px)}.reel .screen{margin:0}
+ .portrait .screen{--media-max-height:60vh;--media-max-height:60dvh}.notes p{margin-bottom:18px}
+ .switch>*{min-height:44px;display:flex;align-items:center}
+ #credits dl>div{font-size:.9rem}
+ .profile>div{grid-template-columns:1fr;gap:5px}
+ .profile dt{font-size:.88rem}
+ .profile{gap:22px}
+ .reel-head h2,.reel-head time{font-size:.72rem}
+ .reel-cover{border-radius:5px}
+ .reel-cover span{gap:7px}
+}
+@media(max-width:575px){.grid{grid-template-columns:1fr;gap:28px}.meta{font-size:1.08rem;margin-top:11px}}
+@media(max-width:365px){.contact-link svg{display:none}.brand{font-size:.94rem}.brand img{width:29px;height:29px}.contact-link{padding-inline:9px}}
+@media(max-height:500px) and (orientation:landscape){
+ .screen{--media-max-height:68vh;--media-max-height:68dvh}
+ .portrait .screen{--media-max-height:68vh;--media-max-height:68dvh}
+ #viewer img{height:calc(100vh - 134px);height:calc(100dvh - 134px)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
+
 </head>
-<body>
-
-<header class="nav" id="nav">
-  <div class="wrap">
-    <a href="#top" class="brand"><span class="head"><img data-mascot="hello" alt=""></span>Arghavan Mohaqeq</a>
-    <nav class="nav-links" aria-label="Main">
-      <a href="#reel">Reel</a>
-      <a href="#work">Work</a>
-      <a href="#stills" class="hide-sm">Stills</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </div>
+<body id="top">
+<header class="wrap">
+  <a class="brand" href="#top"><img src="https://d2ol7oe51mr4n9.cloudfront.net/user_3JM9Zf3TExXXFtsrGc8W2PnGrLR/95678f3b-fb49-49d0-be4c-5c11c747b50e.webp" width="46" height="46" alt="">Arghavan Mohaqeq</a>
+  <nav aria-label="Portfolio"><a href="#reel">Reel</a><a href="#work">Work</a><a href="#stills">Stills</a><a href="#about">About</a></nav>
+  <a class="contact-link" href="#contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2.5"/><path d="m3 6 9 7 9-7"/></svg>Get in touch</a>
 </header>
-
-<main id="top">
-
-<section class="hero">
-  <div class="wrap">
-    <div>
-      <h1>AI films, directed <em>shot by shot.</em></h1>
-      <p>I’m Arghavan Mohaqeq, an AI-driven director. I focus on video and image generation, storyboarding and directing, and finish every film in After Effects, Premiere Pro and Photoshop.</p>
-      <span class="now"><i></i>Now in production: an original animated series</span>
-    </div>
-    <div class="hero-mascot"><div data-fig="haul" data-alt="Arghavan’s clay mascot hauling a bundle of creative tools"></div></div>
-  </div>
+<main>
+<section class="hero wrap">
+ <div class="intro">
+  <h1>AI films, directed<br><em>shot by shot.</em></h1>
+  <p>I’m Arghavan Mohaqeq, an AI film director and motion designer.</p>
+ </div>
+ <div class="figure">
+  <img src="https://d2ol7oe51mr4n9.cloudfront.net/user_3JM9Zf3TExXXFtsrGc8W2PnGrLR/a7b9ab4b-96a7-4342-aa2e-0ebc3f367ea2.webp" width="1600" height="930" fetchpriority="high" alt="A little clay character carrying a bundle of filmmaking tools">
+  <svg class="marks" viewBox="0 0 82 66" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="5.3" stroke-linecap="round"><path d="M56 45Q45 13 40 7M38 52Q21 39 8 36M72 40 76 17"/></g></svg>
+ </div>
 </section>
-
-<section id="reel">
-  <div class="wrap">
-    <div class="work-head"><span class="label">Showreel 2026</span><span class="label">0:48</span></div>
-    <button class="reel" id="reelBtn" aria-label="Play showreel">
-      <img id="reelPoster" alt="Showreel 2026" loading="lazy">
-      <span class="reel-play"><svg viewBox="0 0 12 14"><path d="M0 0l12 7-12 7z" fill="#111"/></svg>Play reel</span>
-    </button>
-  </div>
+<section class="wrap collection" id="reel" aria-labelledby="reel-title">
+ <div class="reel-head"><h2 id="reel-title">Showreel 2026</h2><time datetime="PT46S">0:46</time></div>
+ <a class="reel-cover" href="#film/showreel" aria-label="Play reel, Showreel 2026">
+  <img src="https://amhq-showreel-2026.moonlitactor64.chatgpt.site/showreel-2026.webp" width="1600" height="900" alt="A blue SUV speeding through a sunlit city">
+  <span><svg viewBox="0 0 16 18" fill="currentColor" aria-hidden="true"><path d="M1 2a1.5 1.5 0 012.3-1.3l11.6 7a1.5 1.5 0 010 2.6l-11.6 7A1.5 1.5 0 011 16Z"/></svg>Play reel</span>
+ </a>
 </section>
-
-<section class="section" id="work">
-  <div class="wrap">
-    <div class="work-head">
-      <span class="label">Selected work</span>
-      <div class="filters" id="filters" role="tablist" aria-label="Filter by category"></div>
-    </div>
-    <div class="grid" id="grid"></div>
-  </div>
+<section class="wrap collection" id="work">
+ <div class="section-head"><h2>Selected <em>work</em></h2><div class="tabs" id="filters" role="group" aria-label="Filter projects"></div></div>
+ <div id="grid" class="grid"></div>
 </section>
-
-<section class="section" id="stills">
-  <div class="wrap">
-    <div class="work-head">
-      <span class="label">Stills</span>
-      <div class="filters" id="tabs" role="tablist" aria-label="Choose a collection"></div>
-    </div>
-    <div class="stills-grid" id="stillsGrid"></div>
-  </div>
+<section class="wrap collection" id="stills">
+ <div class="section-head"><h2>Stills</h2><div class="tabs" id="tabs" role="group" aria-label="Still collections"></div></div>
+ <div id="images"></div>
 </section>
-
-<section class="section" id="about">
-  <div class="wrap about">
-    <div class="about-side">
-      <span class="label">About</span>
-      <div data-fig="studio" data-alt="Arghavan’s clay mascot at its editing desk"></div>
-    </div>
-    <div>
-      <p>I direct AI films the way animators work: frame by frame, with a plan for every shot.</p>
-      <p>My focus is AI video and image generation, storyboarding and directing. Characters stay on-model, pacing is cut by hand, and post-production happens in After Effects, Premiere Pro and Photoshop.</p>
-      <p>I’m currently directing an original animated series, from storyboard to final cut.</p>
-      <dl>
-        <dt>Focus</dt><dd>AI video generation · AI image generation · Storyboarding · AI-driven directing</dd>
-        <dt>Services</dt><dd>Animated series · Commercials · Brand films · Character animation · Music films · Motion graphics · AI pipelines for teams</dd>
-        <dt>Tools</dt><dd class="tools">
-          <div><b>Seedance 2.5 · Wan 3 · GPT Image 2 · GPT Image 2.5</b></div>
-          <div>Higgsfield · Suno · ElevenLabs · Claude</div>
-          <div><span>Veo · Runway · Nano Banana · Google AI Studio · Weavy · Artlist</span></div>
-        </dd>
-        <dt>Post</dt><dd>After Effects · Premiere Pro · Photoshop</dd>
-        <dt>Based in</dt><dd>Tehran · working remotely</dd>
-      </dl>
-    </div>
+<section class="wrap" id="about">
+ <div class="bio">
+  <img src="https://amhq-showreel-2026.moonlitactor64.chatgpt.site/how-i-work.webp" width="1122" height="1402" alt="Cinematic concept art of Arghavan’s clay mascot, with character expression and storyboard sketches" loading="lazy">
+  <div><h2>How I <em>work</em></h2>
+  <p class="lead">I direct commercials, animated shorts and music films from the first sketch to the final grade.</p>
+  <div class="step"><h3>Story &amp; direction</h3><p>I write the script and build character sheets. I use storyboards to direct each scene, choosing where a character looks, when they react and how one shot leads into the next.</p></div>
+  <div class="step"><h3>Camera &amp; generation</h3><p>In Blender, I block the action, test camera moves and fine-tune the timing. I use those decisions to guide video generation with models such as Seedance and Wan.</p></div>
+  <div class="step"><h3>Editing &amp; color</h3><p>I edit in Adobe Premiere Pro and DaVinci Resolve, then match the shots and grade the film in Resolve. I use After Effects for compositing and finishing.</p></div>
   </div>
+ </div>
+ <dl class="profile">
+  <div><dt>Focus</dt><dd>AI video generation · AI image generation · Storyboarding · AI-driven directing</dd></div>
+  <div><dt>Services</dt><dd>Animated series · Commercials · Brand films · Character animation · Music films · Motion graphics · AI pipelines for teams</dd></div>
+  <div><dt>AI tools</dt><dd>
+   <div><b>Seedance 2.5 · Wan 3 · GPT Image 2 · GPT Image 2.5</b></div>
+   <div>Higgsfield · Suno · ElevenLabs · Claude</div>
+   <div class="other">Veo · Runway · Nano Banana · Google AI Studio · Weavy · Artlist</div>
+  </dd></div>
+  <div><dt>Tools</dt><dd>Blender · After Effects · Premiere Pro · DaVinci Resolve</dd></div>
+ </dl>
 </section>
-
-<section class="contact" id="contact">
-  <div class="wrap">
-    <span class="label">Contact</span>
-    <h2 style="margin-top:16px">Have a brief?<br>Let’s talk.</h2>
-    <a class="mail" id="mail"></a>
-    <div class="links" id="links"></div>
-    <footer class="foot">
-      <span>© <span id="year"></span> Arghavan Mohaqeq</span>
-      <a href="#top">Back to top ↑</a>
-    </footer>
-  </div>
-</section>
-
 </main>
-
-<div class="modal" id="videoModal" role="dialog" aria-modal="true" aria-label="Video player">
-  <button class="modal-close" data-close aria-label="Close"><svg viewBox="0 0 16 16" fill="none"><path d="M3 3l10 10M13 3L3 13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
-  <div class="vm">
-    <div class="vm-stage" id="vmStage"></div>
-    <div class="vm-info"><h3 id="vmTitle"></h3><p id="vmDesc"></p></div>
+<footer id="contact"><div class="wrap">
+ <h2>Let’s talk <em>film.</em></h2>
+ <a class="mail" href="mailto:arqavanmohaqeq@gmail.com">arqavanmohaqeq@gmail.com</a>
+ <div class="social"><a href="https://www.linkedin.com/in/arghavan-mohaghegh/" target="_blank" rel="noopener">LinkedIn<svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 14 14 2M4 2h10v10"/></svg></a><a href="https://t.me/arqavanmohaqeq" target="_blank" rel="noopener">Telegram<svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 14 14 2M4 2h10v10"/></svg></a></div>
+ <div class="foot"><span>© <span id="year"></span> Arghavan Mohaqeq</span><a href="#top">Back to top</a></div>
+</div></footer>
+<dialog id="film" aria-labelledby="film-title">
+ <div class="frame">
+ <div class="bar"><span id="movie-type"></span><button class="close" aria-label="Close film" autofocus>Close <span aria-hidden="true">×</span></button></div>
+ <div class="film-layout">
+  <div class="screen"><video controls playsinline preload="metadata" id="player"></video><div class="media-status" role="status" hidden><span>The video could not load. Check your connection and try again.</span><button id="retry-video">Retry</button><a id="open-video" target="_blank" rel="noopener">Open video directly</a></div></div>
+  <div class="notes"><h2 id="film-title"></h2><p id="synopsis"></p>
+   <div id="credits"><h3>Project credits</h3><dl></dl></div>
   </div>
-</div>
-
-<div class="modal" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
-  <button class="modal-close" data-close aria-label="Close"><svg viewBox="0 0 16 16" fill="none"><path d="M3 3l10 10M13 3L3 13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
-  <button class="lb-nav lb-prev" id="lbPrev" aria-label="Previous image"><svg viewBox="0 0 20 20" fill="none"><path d="M12.5 4l-6 6 6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-  <img class="lb-img" id="lbImg" alt="">
-  <button class="lb-nav lb-next" id="lbNext" aria-label="Next image"><svg viewBox="0 0 20 20" fill="none"><path d="M7.5 4l6 6-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-</div>
-
+ </div>
+ <div class="switch"><a id="prev">Previous project</a><a id="next">Next project</a></div>
+ </div>
+</dialog>
+<dialog id="viewer" aria-label="Still viewer">
+ <div class="still-box"><div class="bar"><span id="still-label"></span><button class="close" aria-label="Close image" autofocus>Close <span aria-hidden="true">×</span></button></div>
+ <img id="photo" alt=""><div class="switch"><button id="prev-img">Previous</button><button id="next-img">Next</button></div></div>
+</dialog>
 <script>
-/* ═══════════════ 1. SETTINGS ═══════════════ */
-const CONFIG = {
-  email: 'arqavanmohaqeq@gmail.com',
-  links: {
-    LinkedIn: 'https://www.linkedin.com/in/arghavan-mohaghegh/',
-    Telegram: 'https://t.me/arqavanmohaqeq',
-    Instagram: '',   // full URL; empty ones are hidden
-    Behance: ''
+// Each project uses its original hosted video and cover.
+const projects = [
+  {
+    "id": "batabe",
+    "title": "Batabe — musical brand film",
+    "cat": "musical",
+    "vertical": true,
+    "year": 2026,
+    "spec": false,
+    "duration": 32,
+    "desc": "A phone call brings two characters into the same world. The rhythm of the song carries them from a split-screen conversation to a run through the city.",
+    "video": "https://res.cloudinary.com/dnpjq9qzk/video/upload/v1788337284/batabe_musical_yxqv53.mp4",
+    "cover": "https://amhq.ir/assets/batabe_cover.png.jpeg"
+  },
+  {
+    "id": "gucci",
+    "title": "Gucci — fashion film",
+    "cat": "luxury",
+    "vertical": false,
+    "year": 2026,
+    "spec": true,
+    "duration": 12,
+    "desc": "A woman and her dogs move from a garden to a quiet interior. Her gaze carries the cut from the wide shot to the portrait.",
+    "video": "https://res.cloudinary.com/dnpjq9qzk/video/upload/q_auto/f_auto/v1780421465/The_tone_shifts_1080p_202601222230_p4myw4.mp4",
+    "cover": "https://amhq.ir/assets/gucci-cover.webp"
+  },
+  {
+    "id": "hookah",
+    "title": "Batabe — comic short",
+    "cat": "anim",
+    "vertical": true,
+    "year": 2026,
+    "spec": false,
+    "duration": 19,
+    "desc": "A message sends a flustered character scrambling for a solution. Comic panels and exaggerated reactions carry the story into the Batabe app.",
+    "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM9Zf3TExXXFtsrGc8W2PnGrLR/b14bc715-ca9e-413f-b04c-fec7b8498b7e.mp4",
+    "cover": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM9Zf3TExXXFtsrGc8W2PnGrLR/7ec54e8e-d165-42b9-be0e-8e3a6f9bb194.jpg"
+  },
+  {
+    "id": "kixmax",
+    "title": "KIX MAX — brand song",
+    "cat": "musical",
+    "vertical": false,
+    "year": 2026,
+    "spec": true,
+    "duration": 43,
+    "desc": "Three animated singers take their song from the stage to a city street, with a police officer close behind.",
+    "video": "https://res.cloudinary.com/dnpjq9qzk/video/upload/q_auto/f_auto/v1780420606/kixmax-video_mvfu9w.mp4",
+    "cover": "https://amhq.ir/assets/kixmax-cover.webp"
+  },
+  {
+    "id": "potato",
+    "title": "The potato that came to Persia",
+    "cat": "story",
+    "vertical": true,
+    "year": 2026,
+    "spec": false,
+    "duration": 39,
+    "desc": "A Qajar-era history told in painted, archival-style frames.",
+    "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM9Zf3TExXXFtsrGc8W2PnGrLR/07aac5d2-fdd8-42dd-adf3-978ef051855e.mp4",
+    "cover": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM9Zf3TExXXFtsrGc8W2PnGrLR/13255ee3-39c7-4925-bb26-e8164e12ce17.jpg"
+  },
+  {
+    "id": "blu",
+    "title": "Blu Bank — bill payments",
+    "cat": "anim",
+    "vertical": true,
+    "year": 2026,
+    "spec": true,
+    "duration": 36,
+    "desc": "Movie night falls apart when an overdue bill turns up in the popcorn. A change in the character’s expression sets up the punchline.",
+    "video": "https://res.cloudinary.com/dnpjq9qzk/video/upload/v1780413413/blu-video_s5omma.mp4",
+    "cover": "https://amhq.ir/assets/blu-cover.webp"
+  },
+  {
+    "id": "digikala",
+    "title": "Digikala — AI assistant",
+    "cat": "motion",
+    "vertical": false,
+    "year": 2026,
+    "spec": true,
+    "duration": 22,
+    "desc": "Motion graphics showing how Digikala’s AI shopping assistant guides customers to the right product.",
+    "video": "https://res.cloudinary.com/dnpjq9qzk/video/upload/v1788336090/digikala1_3_h25jmr.mp4",
+    "cover": "https://amhq.ir/assets/digikala-cover.png"
+  },
+  {
+    "id": "presenter",
+    "title": "Batabe — wedding guide",
+    "cat": "real",
+    "vertical": true,
+    "year": 2026,
+    "spec": false,
+    "duration": 22,
+    "desc": "A photoreal AI presenter walking viewers through wedding venues and services.",
+    "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM9Zf3TExXXFtsrGc8W2PnGrLR/0c8e6f53-5258-4fd6-a810-53aed5e6cb5d.mp4",
+    "cover": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM9Zf3TExXXFtsrGc8W2PnGrLR/648ff7ac-1853-4f6f-96ae-9327a4377774.jpg"
+  },
+  {
+    "id": "kfc",
+    "title": "The KFC story",
+    "cat": "story",
+    "vertical": true,
+    "year": 2025,
+    "spec": false,
+    "duration": 53,
+    "desc": "A narrative retelling of how KFC became one of the world’s best-known fast-food brands.",
+    "video": "https://res.cloudinary.com/dnpjq9qzk/video/upload/q_auto/f_auto/v1780423302/kfccc_f6soxu.mp4",
+    "cover": "https://amhq.ir/assets/kfc-cover.webp"
+  },
+  {
+    "id": "deliplus",
+    "title": "Deliplus — skincare",
+    "cat": "real",
+    "vertical": false,
+    "year": 2025,
+    "spec": false,
+    "duration": 17,
+    "desc": "A quiet skincare film built on soft light, slow motion and minimal frames.",
+    "video": "https://res.cloudinary.com/dnpjq9qzk/video/upload/q_auto/f_auto/v1780420177/deliplus-video_u41y31.mp4",
+    "cover": "https://amhq.ir/assets/deliplus-cover.webp"
+  },
+  {
+    "id": "hands",
+    "title": "Batabe — in hand",
+    "cat": "real",
+    "vertical": true,
+    "year": 2026,
+    "spec": false,
+    "duration": 18,
+    "desc": "A photoreal hands-and-phone spot for the Batabe app.",
+    "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM9Zf3TExXXFtsrGc8W2PnGrLR/c4e63faf-ab35-40cf-b61a-f90c32b2a469.mp4",
+    "cover": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM9Zf3TExXXFtsrGc8W2PnGrLR/fcb2f166-b752-4aae-96b4-3fffd4774e96.jpg"
+  },
+  {
+    "id": "fedox",
+    "title": "Fedox — brand character",
+    "cat": "anim",
+    "vertical": false,
+    "year": 2025,
+    "spec": false,
+    "duration": 19,
+    "desc": "A gym becomes a stage for the Fedox character as the ingredients in his snack swirl around him.",
+    "video": "https://res.cloudinary.com/dnpjq9qzk/video/upload/q_auto/f_auto/v1780421271/This_is_a_1080p_202601061459_4_l9be3z.mp4",
+    "cover": "https://amhq.ir/assets/fedox-cover.webp"
+  },
+  {
+    "id": "watermelon",
+    "title": "Watermelon burst",
+    "cat": "real",
+    "vertical": true,
+    "year": 2026,
+    "spec": false,
+    "duration": 10,
+    "desc": "A still portrait turns into a slow-motion study of impact as a watermelon bursts against the subject’s sunglasses.",
+    "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM9Zf3TExXXFtsrGc8W2PnGrLR/b715cb28-3790-47c5-9ffa-198bb49294e7.mp4",
+    "cover": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM9Zf3TExXXFtsrGc8W2PnGrLR/6c676996-ac1d-4dee-9145-b087c0deb333.jpg"
   }
-};
-
-/* ═══════════════ MASCOT ═══════════════
-   Put the HD files in assets/mascot/. If they are missing, the backup links are used. */
-const MASCOT = {
-  haul:   { src:'assets/mascot/haul.webp',   backup:'https://d2ol7oe51mr4n9.cloudfront.net/user_3JM9Zf3TExXXFtsrGc8W2PnGrLR/a7b9ab4b-96a7-4342-aa2e-0ebc3f367ea2.webp',   ratio:'836/486', lids:[[.9,54.6,5.4,12],[10.4,54.6,6.8,12.2]],   skin:['#f3cdb5','#e2ad93'] },
-  hello:  { src:'assets/mascot/hello.webp',  backup:'https://d2ol7oe51mr4n9.cloudfront.net/user_3JM9Zf3TExXXFtsrGc8W2PnGrLR/95678f3b-fb49-49d0-be4c-5c11c747b50e.webp',  ratio:'1/1',     lids:[[35.3,37.7,9.8,10.5],[54.1,37.6,10,10.4]], skin:['#f0c6aa','#d9a68b'] },
-  studio: { src:'assets/mascot/studio.webp', backup:'https://d2ol7oe51mr4n9.cloudfront.net/user_3JM9Zf3TExXXFtsrGc8W2PnGrLR/a059a26a-018a-4571-bae2-b6316b66bc2e.webp', ratio:'4/5',     lids:[[31.6,44,17.6,13.9],[64.3,43.3,15.1,13.3]], skin:['#e6b99c','#c9977d'] }
-};
-
-/* ═══════════════ SHOWREEL ═══════════════
-   Put showreel.mp4 and showreel-poster.jpg in assets/. If missing, the backup links are used. */
-const SHOWREEL = {
-  video: 'assets/showreel.mp4',        backup: 'https://d2ol7oe51mr4n9.cloudfront.net/user_3JM9Zf3TExXXFtsrGc8W2PnGrLR/f57710f6-2795-4efd-ad9a-dac0c8fc695a.mp4',
-  poster: 'assets/showreel-poster.jpg', posterBackup: 'https://d2ol7oe51mr4n9.cloudfront.net/user_3JM9Zf3TExXXFtsrGc8W2PnGrLR/a6ee9803-b439-4b50-8f38-a03335beab7b.jpg'
-};
-
-/* ═══════════════ 2. CATEGORIES ═══════════════ */
-const CATS = {
-  real:     'Real',
-  luxury:   'Luxury brand',
-  anim:     'Animation',
-  story:    'Story',
-  musical:  'Musical',
-  motion:   'Motion graphics'
-};
-
-/* ═══════════════ 3. PROJECTS ═══════════════
-   cat:    one of the keys above
-   o:      'h' = horizontal, 'v' = vertical (sizes the player)
-   spec:   true = self-initiated work, not a client commission (shows an "On spec" tag)
-   video:  an .mp4 link (Cloudinary etc.)  — OR —  drive: a Google Drive file ID
-   cover:  image shown on the card. Drive projects use the Drive thumbnail if left empty. */
-const PROJECTS = [
-  { id:'gucci', cat:'luxury', o:'h', spec:true, year:2026, title:'Gucci — fashion film',
-    desc:'A fashion film blending cinematic motion, luxury styling and experimental visual effects.',
-    video:'https://res.cloudinary.com/dnpjq9qzk/video/upload/q_auto/f_auto/v1780421465/The_tone_shifts_1080p_202601222230_p4myw4.mp4', cover:'assets/gucci-cover.webp' },
-
-  { id:'watermelon', cat:'real', o:'v', year:2026, title:'Watermelon burst',
-    desc:'A photoreal portrait that breaks into a slow-motion burst of fruit.',
-    video:'https://d2ol7oe51mr4n9.cloudfront.net/user_3JM9Zf3TExXXFtsrGc8W2PnGrLR/b715cb28-3790-47c5-9ffa-198bb49294e7.mp4', cover:'https://d2ol7oe51mr4n9.cloudfront.net/user_3JM9Zf3TExXXFtsrGc8W2PnGrLR/6c676996-ac1d-4dee-9145-b087c0deb333.jpg' },
-
-  { id:'kixmax', cat:'musical', o:'h', spec:true, year:2026, title:'KIX MAX — brand song',
-    desc:'A music-driven brand film combining animation, rhythmic poetry and tight editing.',
-    video:'https://res.cloudinary.com/dnpjq9qzk/video/upload/q_auto/f_auto/v1780420606/kixmax-video_mvfu9w.mp4', cover:'assets/kixmax-cover.webp' },
-
-  { id:'potato', cat:'story', o:'v', year:2026, title:'The potato that came to Persia',
-    desc:'A Qajar-era history told in painted, archival-style frames.',
-    video:'https://d2ol7oe51mr4n9.cloudfront.net/user_3JM9Zf3TExXXFtsrGc8W2PnGrLR/07aac5d2-fdd8-42dd-adf3-978ef051855e.mp4', cover:'https://d2ol7oe51mr4n9.cloudfront.net/user_3JM9Zf3TExXXFtsrGc8W2PnGrLR/13255ee3-39c7-4925-bb26-e8164e12ce17.jpg' },
-
-  { id:'blu', cat:'anim', o:'v', spec:true, year:2026, title:'Blu Bank — bill payments',
-    desc:'An animated commercial showing how Blu makes paying bills fast and effortless.',
-    video:'https://res.cloudinary.com/dnpjq9qzk/video/upload/v1780413413/blu-video_s5omma.mp4', cover:'assets/blu-cover.webp' },
-
-  { id:'digikala', cat:'motion', o:'h', spec:true, year:2026, title:'Digikala — AI assistant',
-    desc:'Motion graphics showing how Digikala’s AI shopping assistant guides customers to the right product.',
-    video:'https://res.cloudinary.com/dnpjq9qzk/video/upload/v1788336090/digikala1_3_h25jmr.mp4', cover:'assets/digikala-cover.png' },
-
-  { id:'presenter', cat:'real', o:'v', year:2026, title:'Batabe — wedding guide',
-    desc:'A photoreal AI presenter walking viewers through wedding venues and services.',
-    video:'https://d2ol7oe51mr4n9.cloudfront.net/user_3JM9Zf3TExXXFtsrGc8W2PnGrLR/0c8e6f53-5258-4fd6-a810-53aed5e6cb5d.mp4', cover:'https://d2ol7oe51mr4n9.cloudfront.net/user_3JM9Zf3TExXXFtsrGc8W2PnGrLR/648ff7ac-1853-4f6f-96ae-9327a4377774.jpg' },
-
-  { id:'batabe', cat:'musical', o:'v', year:2026, title:'Batabe — musical brand film',
-    desc:'A musical brand film introducing the Batabe platform through character-led animation.',
-    video:'https://res.cloudinary.com/dnpjq9qzk/video/upload/v1788337284/batabe_musical_yxqv53.mp4', cover:'assets/batabe_cover.png.jpeg' },
-
-  { id:'hookah', cat:'anim', o:'v', year:2026, title:'Batabe — comic short',
-    desc:'A comic-book style short that ends in the Batabe app.',
-    video:'https://d2ol7oe51mr4n9.cloudfront.net/user_3JM9Zf3TExXXFtsrGc8W2PnGrLR/b14bc715-ca9e-413f-b04c-fec7b8498b7e.mp4', cover:'https://d2ol7oe51mr4n9.cloudfront.net/user_3JM9Zf3TExXXFtsrGc8W2PnGrLR/7ec54e8e-d165-42b9-be0e-8e3a6f9bb194.jpg' },
-
-  { id:'kfc', cat:'story', o:'v', year:2025, title:'The KFC story',
-    desc:'A narrative retelling of how KFC became one of the world’s best-known fast-food brands.',
-    video:'https://res.cloudinary.com/dnpjq9qzk/video/upload/q_auto/f_auto/v1780423302/kfccc_f6soxu.mp4', cover:'assets/kfc-cover.webp' },
-
-  { id:'deliplus', cat:'real', o:'h', year:2025, title:'Deliplus — skincare',
-    desc:'A quiet skincare film built on soft light, slow motion and minimal frames.',
-    video:'https://res.cloudinary.com/dnpjq9qzk/video/upload/q_auto/f_auto/v1780420177/deliplus-video_u41y31.mp4', cover:'assets/deliplus-cover.webp' },
-
-  { id:'hands', cat:'real', o:'v', year:2026, title:'Batabe — in hand',
-    desc:'A photoreal hands-and-phone spot for the Batabe app.',
-    video:'https://d2ol7oe51mr4n9.cloudfront.net/user_3JM9Zf3TExXXFtsrGc8W2PnGrLR/c4e63faf-ab35-40cf-b61a-f90c32b2a469.mp4', cover:'https://d2ol7oe51mr4n9.cloudfront.net/user_3JM9Zf3TExXXFtsrGc8W2PnGrLR/fcb2f166-b752-4aae-96b4-3fffd4774e96.jpg' },
-
-  { id:'fedox', cat:'anim', o:'h', year:2025, title:'Fedox — brand character',
-    desc:'An animated brand character introducing Fedox’s healthy ingredients.',
-    video:'https://res.cloudinary.com/dnpjq9qzk/video/upload/q_auto/f_auto/v1780421271/This_is_a_1080p_202601061459_4_l9be3z.mp4', cover:'assets/fedox-cover.webp' }
 ];
 
-/* ═══════════════ 4. STILLS ═══════════════ */
-const GALLERIES = [
-  { name:'Key visuals',  folder:'poster',    images:['poster1.jpg','poster2.jpg','poster3.jpg','poster4.jpg'] },
-  { name:'Collages',     folder:'collage',   images:['collage1.jpg','collage2.webp','collage3.jpg','collage4.jpg'] },
-  { name:'Brand design', folder:'photo',     images:['photo1.jpg','photo2.jpg','photo3.jpg','photo4.jpg'] },
-  { name:'Characters',   folder:'character', images:['character1.jpg','character2.jpg','character3.jpg','character4.jpg'] }
-];
-
-/* ═══════════════ code below — no need to edit ═══════════════ */
-const $ = (s, r = document) => r.querySelector(s);
-const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const coverOf = p => p.cover || (p.drive ? `https://drive.google.com/thumbnail?id=${p.drive}&sz=w1200` : '');
-let activeCat = 'all', activeTab = 0, lbI = 0;
-
-function renderFilters() {
-  const keys = ['all', ...Object.keys(CATS).filter(k => PROJECTS.some(p => p.cat === k))];
-  $('#filters').innerHTML = keys.map(k => {
-    const n = k === 'all' ? PROJECTS.length : PROJECTS.filter(p => p.cat === k).length;
-    return `<button class="filter${k === activeCat ? ' active' : ''}" role="tab" aria-selected="${k === activeCat}" data-cat="${k}">${k === 'all' ? 'All' : CATS[k]}<sup>${n}</sup></button>`;
-  }).join('');
+const galleries = {
+  "Key visuals": [
+    "https://amhq.ir/assets/poster/poster1.jpg",
+    "https://amhq.ir/assets/poster/poster2.jpg",
+    "https://amhq.ir/assets/poster/poster3.jpg",
+    "https://amhq.ir/assets/poster/poster4.jpg"
+  ],
+  "Collages": [
+    "https://amhq.ir/assets/collage/collage1.jpg",
+    "https://amhq.ir/assets/collage/collage2.webp",
+    "https://amhq.ir/assets/collage/collage3.jpg",
+    "https://amhq.ir/assets/collage/collage4.jpg"
+  ],
+  "Brand design": [
+    "https://amhq.ir/assets/photo/photo1.jpg",
+    "https://amhq.ir/assets/photo/photo2.jpg",
+    "https://amhq.ir/assets/photo/photo3.jpg",
+    "https://amhq.ir/assets/photo/photo4.jpg"
+  ],
+  "Characters": [
+    "https://amhq.ir/assets/character/character1.jpg",
+    "https://amhq.ir/assets/character/character2.jpg",
+    "https://amhq.ir/assets/character/character3.jpg",
+    "https://amhq.ir/assets/character/character4.jpg"
+  ]
+};
+const categories={all:'All',musical:'Musical',luxury:'Fashion',anim:'Animation',real:'Realism',story:'Story',motion:'Motion graphics'};
+const author='Arghavan Mohaqeq';
+const roles=['Screenplay','Storyboards','Character sheets','Video production','Direction','Post-production'];
+const reel = {
+  "id": "showreel",
+  "title": "Showreel 2026",
+  "duration": 46,
+  "video": "https://amhq-showreel-2026.moonlitactor64.chatgpt.site/showreel-2026.mp4",
+  "cover": "https://amhq-showreel-2026.moonlitactor64.chatgpt.site/showreel-2026.webp"
+};
+const $=q=>document.querySelector(q);
+const film=$('#film'),viewer=$('#viewer'),player=$('#player');
+const clip=p=>p.video;
+const poster=p=>p.cover;
+const duration=p=>[Math.floor(p.duration/60),p.duration%60].map(n=>String(n).padStart(2,'0')).join(':');
+const url=p=>'#film/'+p.id;
+let current='all',group=Object.keys(galleries)[0],imageIndex=0,fromPage=false,activePreview;
+function stopPreview(){
+ if(!activePreview)return;
+ const v=activePreview; activePreview=null;
+ v.pause();v.parentNode.classList.remove('preview');
+ v.removeAttribute('src');v.load();
 }
-function renderGrid() {
-  const list = PROJECTS.filter(p => activeCat === 'all' || p.cat === activeCat);
-  $('#grid').innerHTML = list.map((p, i) => `
-    <article class="card" style="animation-delay:${Math.min(i, 8) * 50}ms">
-      <button class="media" data-id="${p.id}" aria-label="Play ${esc(p.title)}">
-        <img src="${esc(coverOf(p))}" alt="Still from ${esc(p.title)}" loading="lazy" decoding="async" onerror="this.style.visibility='hidden'">
-        ${p.video ? `<video muted loop playsinline preload="none" data-src="${esc(p.video)}"></video>` : ''}
-        ${p.spec ? '<span class="tag">On spec</span>' : ''}
-        <span class="play"><svg viewBox="0 0 12 14"><path d="M0 0l12 7-12 7z" fill="#111"/></svg></span>
-      </button>
-      <div class="meta"><h3>${esc(p.title)}</h3><span>${p.year}</span></div>
-      <div class="cat">${CATS[p.cat]}</div>
-    </article>`).join('');
-}
-function renderStills() {
-  $('#tabs').innerHTML = GALLERIES.map((g, i) => `<button class="filter${i === activeTab ? ' active' : ''}" role="tab" aria-selected="${i === activeTab}" data-tab="${i}">${esc(g.name)}</button>`).join('');
-  const g = GALLERIES[activeTab];
-  $('#stillsGrid').innerHTML = g.images.map((img, i) => `<button data-i="${i}" aria-label="Open ${esc(g.name)} image ${i + 1}"><img src="assets/${g.folder}/${img}" alt="${esc(g.name)}, image ${i + 1}" loading="lazy" decoding="async"></button>`).join('');
-}
-function renderContact() {
-  const m = $('#mail'); m.textContent = CONFIG.email; m.href = 'mailto:' + CONFIG.email;
-  $('#links').innerHTML = Object.entries(CONFIG.links).filter(([, u]) => u).map(([n, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${n} ↗</a>`).join('');
-  $('#year').textContent = new Date().getFullYear();
-}
-
-/* hover previews */
-if (matchMedia('(hover:hover) and (pointer:fine)').matches) {
-  $('#grid').addEventListener('mouseover', e => {
-    const m = e.target.closest('.media'); if (!m || m.contains(e.relatedTarget)) return;
-    const v = m.querySelector('video'); if (!v) return;
-    if (!v.src) v.src = v.dataset.src;
-    v.play().then(() => m.classList.add('playing')).catch(() => {});
+function renderWork(){
+ stopPreview();
+ const list=projects.filter(p=>current==='all'||p.cat===current);
+ $('#grid').innerHTML=list.map(p=>`
+ <a href="${url(p)}" class="project" aria-label="View ${p.title}">
+  <span class="media">
+   <img src="${poster(p)}" loading="lazy" decoding="async" alt="">
+   <video muted loop playsinline preload="none" data-file="${clip(p)}" aria-hidden="true"></video>
+   <span class="play"><svg viewBox="0 0 16 18" fill="currentColor" aria-hidden="true"><path d="M1 2a1.5 1.5 0 012.3-1.3l11.6 7a1.5 1.5 0 010 2.6l-11.6 7A1.5 1.5 0 011 16Z"/></svg></span>
+   <span class="time">${duration(p)}</span>
+  </span>
+  <span class="meta"><span>${p.title}</span><small>${p.year}</small></span>
+  <span class="tags">${categories[p.cat]}${p.spec?' · On spec':''}</span>
+ </a>`).join('');
+ // The blurred backdrop is set only when the lazy-loaded cover is available.
+ document.querySelectorAll('.media img').forEach(img=>{
+  const backdrop=()=>{if(img.naturalWidth)img.parentNode.style.setProperty('--cover',`url("${img.currentSrc||img.src}")`)};
+  if(img.complete)backdrop();else img.addEventListener('load',backdrop,{once:true});
+ });
+ if(matchMedia('(min-width:741px) and (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference)').matches&&!navigator.connection?.saveData){
+  document.querySelectorAll('.project').forEach(el=>{
+   let timer;
+   el.onpointerenter=e=>{if(e.pointerType!=='mouse')return;timer=setTimeout(()=>{
+    if(film.open||viewer.open||!el.matches(':hover')) return;
+    stopPreview();
+    const v=el.querySelector('video'); activePreview=v;
+    if(!v.src) v.src=v.dataset.file;
+    v.muted=true;
+    v.play().then(()=>{if(activePreview===v)v.parentNode.classList.add('preview');else v.pause()}).catch(()=>{if(activePreview===v)stopPreview()});
+   },400)};
+   el.onpointerleave=()=>{clearTimeout(timer);if(activePreview===el.querySelector('video'))stopPreview()};
   });
-  $('#grid').addEventListener('mouseout', e => {
-    const m = e.target.closest('.media'); if (!m || m.contains(e.relatedTarget)) return;
-    const v = m.querySelector('video'); if (v) { v.pause(); m.classList.remove('playing'); }
-  });
+ }
 }
-
-/* video modal */
-const vModal = $('#videoModal');
-function openVideo(p) {
-  const st = $('#vmStage'); st.className = 'vm-stage ' + (p.o || 'h');
-  st.innerHTML = p.video
-    ? `<video src="${esc(p.video)}" controls autoplay playsinline ${p.backup ? `onerror="this.onerror=null;this.src='${esc(p.backup)}'"` : ''}></video>`
-    : `<iframe src="https://drive.google.com/file/d/${esc(p.drive)}/preview" allow="autoplay; fullscreen" allowfullscreen title="${esc(p.title)}"></iframe>`;
-  const v = st.querySelector('video');
-  if (v) { v.style.setProperty('--r', p.o === 'v' ? 9/16 : 16/9); v.addEventListener('loadedmetadata', () => { if (v.videoWidth) v.style.setProperty('--r', v.videoWidth / v.videoHeight); }); }
-  $('#vmTitle').textContent = p.title + (p.spec ? ' — on spec' : '');
-  $('#vmDesc').textContent = p.desc;
-  vModal.classList.add('open'); document.body.style.overflow = 'hidden';
+function controls(el,choices,callback){
+ Object.entries(choices).forEach(([key,label],i)=>{
+  const btn=document.createElement('button');btn.textContent=label;btn.setAttribute('aria-pressed',String(!i));
+  btn.onclick=()=>{for(const b of el.children)b.setAttribute('aria-pressed',String(b===btn));callback(key)};
+  el.append(btn);
+ });
 }
-function closeVideo() { $('#vmStage').innerHTML = ''; vModal.classList.remove('open'); document.body.style.overflow = ''; }
-
-/* lightbox */
-const lb = $('#lightbox');
-function showLb() { const g = GALLERIES[activeTab]; $('#lbImg').src = `assets/${g.folder}/${g.images[lbI]}`; $('#lbImg').alt = `${g.name}, image ${lbI + 1}`; }
-function stepLb(d) { const n = GALLERIES[activeTab].images.length; lbI = (lbI + d + n) % n; showLb(); }
-function closeLb() { lb.classList.remove('open'); document.body.style.overflow = ''; }
-
-document.addEventListener('click', e => {
-  const media = e.target.closest('.media');
-  if (media) { const p = PROJECTS.find(x => x.id === media.dataset.id); if (p) openVideo(p); return; }
-  if (e.target.closest('#reelBtn')) return openVideo({ video: SHOWREEL.video, backup: SHOWREEL.backup, o: 'h', title: 'Showreel 2026', desc: 'Selected AI films, 2025–2026.' });
-  const f = e.target.closest('[data-cat]');
-  if (f) { activeCat = f.dataset.cat; renderFilters(); renderGrid(); return; }
-  const t = e.target.closest('[data-tab]');
-  if (t) { activeTab = +t.dataset.tab; renderStills(); return; }
-  const s = e.target.closest('#stillsGrid button');
-  if (s) { lbI = +s.dataset.i; showLb(); lb.classList.add('open'); document.body.style.overflow = 'hidden'; return; }
-  if (e.target.closest('#videoModal [data-close]') || e.target === vModal) return closeVideo();
-  if (e.target.closest('#lightbox [data-close]') || e.target === lb) return closeLb();
+const status=$('.media-status');
+player.addEventListener('loadedmetadata',()=>{
+ if(!player.videoWidth||!player.videoHeight)return;
+ film.classList.toggle('portrait',player.videoHeight>player.videoWidth);
+ player.parentNode.style.setProperty('--media-aspect',String(player.videoWidth/player.videoHeight));
+ status.hidden=true;
 });
-$('#lbPrev').addEventListener('click', () => stepLb(-1));
-$('#lbNext').addEventListener('click', () => stepLb(1));
-document.addEventListener('keydown', e => {
-  if (e.key === 'Escape') { closeVideo(); closeLb(); }
-  if (lb.classList.contains('open') && e.key === 'ArrowRight') stepLb(1);
-  if (lb.classList.contains('open') && e.key === 'ArrowLeft') stepLb(-1);
+player.addEventListener('error',()=>{if(film.open&&player.getAttribute('src'))status.hidden=false});
+$('#retry-video').onclick=()=>{status.hidden=true;player.load();player.play().catch(()=>{})};
+function displayFilm(p,autoplay){
+ stopPreview();
+ const isReel=p===reel;
+ film.classList.toggle('portrait',!!p.vertical);
+ film.classList.toggle('reel',isReel);
+ $('#movie-type').textContent=isReel?reel.title+' · '+duration(reel):[categories[p.cat],p.year,duration(p),p.spec?'On spec':null].filter(Boolean).join(' · ');
+ $('#film-title').textContent=p.title;
+ $('#synopsis').textContent=p.desc||'';
+ $('#credits dl').innerHTML=roles.map(role=>`<div><dt>${role}</dt><dd>${author}</dd></div>`).join('');
+ const index=projects.indexOf(p);
+ $('#prev').href=url(projects[(index+projects.length-1)%projects.length]);
+ $('#next').href=url(projects[(index+1)%projects.length]);
+ player.pause();
+ status.hidden=true;
+ player.parentNode.style.setProperty('--media-aspect',p.vertical?'0.5625':'1.777778');
+ player.poster=poster(p);
+ player.src=clip(p);player.setAttribute('aria-label',p.title);
+ $('#open-video').href=clip(p);
+ if(!film.open)film.showModal();
+ film.scrollTop=0;
+ if(autoplay)player.play().catch(()=>{});
+}
+function route(){
+ const id=location.hash.match(/^#film\/([a-z0-9]+)$/)?.[1];
+ const page=[reel,...projects].find(p=>p.id===id);
+ if(page)displayFilm(page,false);
+ else if(film.open)film.close();
+}
+document.addEventListener('click',e=>{
+ const a=e.target.closest('a[href^="#film/"]');
+ if(!a||e.ctrlKey||e.shiftKey||e.metaKey||e.altKey||e.button!==0)return;
+ e.preventDefault();
+ const page=[reel,...projects].find(p=>url(p)===a.hash);
+ if(!page)return;
+ if(!film.open){fromPage=true;history.pushState(null,'',a.hash)}
+ else history.replaceState(null,'',a.hash);
+ displayFilm(page,true);
 });
-addEventListener('scroll', () => $('#nav').classList.toggle('scrolled', scrollY > 8), { passive: true });
-
-/* mascot */
-const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
-const imgAttrs = k => `src="${MASCOT[k].src}" onerror="this.onerror=null;this.src='${MASCOT[k].backup}'"`;
-document.querySelectorAll('[data-mascot]').forEach(img => { img.src = MASCOT[img.dataset.mascot].src; img.onerror = () => { img.onerror = null; img.src = MASCOT[img.dataset.mascot].backup; }; });
-document.querySelectorAll('[data-fig]').forEach(el => {
-  const k = el.dataset.fig, M = MASCOT[k];
-  const lids = M.lids.map(([l, t, w, h]) => `<span class="lid" style="left:${l}%;top:${t}%;width:${w}%;height:${h}%;--lid1:${M.skin[0]};--lid2:${M.skin[1]}"></span>`).join('');
-  el.outerHTML = `<div class="fig" style="--ratio:${M.ratio}" role="img" aria-label="${esc(el.dataset.alt || '')}"><div class="fig-hop"><img ${imgAttrs(k)} alt="" draggable="false">${lids}</div></div>`;
+window.addEventListener('hashchange',route);
+film.addEventListener('close',()=>{
+ player.pause(); player.removeAttribute('src');player.removeAttribute('poster');player.load();status.hidden=true;
+ if(location.hash.startsWith('#film/')){
+  if(fromPage)history.back();
+  else{history.replaceState(null,'','#work');$('#work').scrollIntoView()}
+ }
+ fromPage=false;
 });
-function once(el, cls) { if (!el || reduceMotion) return; el.classList.remove(cls); void el.offsetWidth; el.classList.add(cls); setTimeout(() => el.classList.remove(cls), 800); }
-document.querySelectorAll('.fig').forEach(f => {
-  const loop = () => { if (!document.hidden) once(f, 'blink'); setTimeout(loop, 2200 + Math.random() * 3000); };
-  setTimeout(loop, 600 + Math.random() * 1500);
-  f.addEventListener('click', () => once(f.querySelector('.fig-hop'), 'hop'));
-});
-
-const rp = $('#reelPoster'); rp.onerror = () => { rp.onerror = () => { rp.style.visibility = 'hidden'; }; rp.src = SHOWREEL.posterBackup; }; rp.src = SHOWREEL.poster;
-
-renderFilters(); renderGrid(); renderStills(); renderContact();
+function showImage(index){
+ const files=galleries[group];
+ imageIndex=(index+files.length)%files.length;
+ $('#photo').src=files[imageIndex];
+ $('#photo').alt=group+' – '+(imageIndex+1);
+ $('#still-label').textContent=group+' · '+(imageIndex+1)+' / '+files.length;
+ if(!viewer.open)viewer.showModal();
+}
+function renderStills(){
+ $('#images').innerHTML=galleries[group].map((file,i)=>`<button aria-label="View ${group} ${i+1}"><img src="${file}" loading="lazy" decoding="async" alt=""></button>`).join('');
+ [...$('#images').children].forEach((btn,i)=>btn.onclick=()=>showImage(i));
+}
+$('#prev-img').onclick=()=>showImage(imageIndex-1);
+$('#next-img').onclick=()=>showImage(imageIndex+1);
+for(const dialog of [viewer,film]){
+ dialog.querySelector('.close').onclick=()=>dialog.close();
+ dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close()});
+ dialog.addEventListener('keydown',e=>{
+  if(e.target===player||!['ArrowLeft','ArrowRight'].includes(e.key))return;
+  const forward=e.key==='ArrowRight';
+  if(dialog===viewer)showImage(imageIndex+(forward?1:-1));
+  else if(!film.classList.contains('reel'))$(forward?'#next':'#prev').click();
+ });
+}
+controls($('#filters'),categories,k=>{current=k;renderWork()});
+controls($('#tabs'),Object.fromEntries(Object.keys(galleries).map(k=>[k,k])),k=>{group=k;renderStills()});
+$('#year').textContent=new Date().getFullYear();
+renderWork();renderStills();route();
 </script>
-</body>
-</html>
+</body></html>
